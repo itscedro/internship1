@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Hatangimana Cedrick</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b0f19;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #111827;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            font-size: 20px;
+            color: #a78bfa;
+        }
+
+        nav a {
+            margin: 0 10px;
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #7c3aed, #14b8a6);
+            padding: 8px 12px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #a78bfa;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            color: #9ca3af;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1f2937;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #14b8a6;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111827;
+            margin-top: 40px;
+        }
+
+        .cv-box {
+            background: #1f2937;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#cv">CV</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn" href="CV_Hatangimana_Cedrick.docx" download>Download CV</a>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Hi, I'm Hatangimana Cedrick</h2>
+        <p>Full Stack Software Engineer | Backend Developer | Problem Solver</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate software developer who builds modern web applications,
+            APIs, and backend systems using Node.js, Express, and databases.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Hard Skills</h3>
+                <p>HTML, CSS, JavaScript, Node.js, Express, React, MySQL, MongoDB</p>
+            </div>
+            <div class="card">
+                <h3>Soft Skills</h3>
+                <p>Communication, Teamwork, Problem Solving, Time Management</p>
+            </div>
+            <div class="card">
+                <h3>Deployment</h3>
+                <p>Vercel, Netlify, Render, GitHub</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Agriculture Management System</h3>
+                <p>Backend system with authentication, patients and doctors management.</p>
+            </div>
+            <div class="card">
+                <h3>Student Grading System</h3>
+                <p>JavaScript app for calculating student grades and results.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cv">
+        <h2>My CV</h2>
+        <div class="cv-box">
+            <p>You can view or download my CV below:</p>
+
+            <a class="btn" href="cv.docx" download>Download CV (Word)</a>
+
+            <br><br>
+
+            <iframe src="CV_Hatangimana_Cedrick.docx"></iframe>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: thecedro777@gmail.com</p>
+        <p>Phine number: +250793393546</p>
+        <p>GitHub: github.com/itscedro</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Hatangimana Cedrick. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
